@@ -1,0 +1,20 @@
+[
+{
+"id": 1,
+"question": "How do I reset my password?",
+"answer": "To reset your password go to /reset-password, enter your email and follow the link we send you.",
+"tags": ["account", "password"]
+},
+{
+"id": 2,
+"question": "What is the refund policy?",
+"answer": "Our refund policy allows returns within 30 days of purchase with proof of purchase.",
+"tags": ["billing", "refund"]
+},
+{
+"id": 3,
+"question": "How can I contact customer support?",
+"answer": "You can contact customer support at support@example.com or call +1-800-555-1234 between 9am-6pm (local time).",
+"tags": ["support", "contact"]
+}
+]
